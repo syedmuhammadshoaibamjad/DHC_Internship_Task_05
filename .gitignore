@@ -1,7 +1,24 @@
+# --- Python & Environment ---
 venv/
 __pycache__/
+*.py[cod]
+
+# --- Jupyter Notebooks ---
 .ipynb_checkpoints/
+
+# --- Model Weights & Training (Very Large Files) ---
+# Prevents 300MB+ files from breaking GitHub limits
+empathy-chatbot-model/
 checkpoint-*/
 empathy-chatbot-results/
+
+# --- Local Data & Cache ---
+# We keep the code, but ignore the raw data to keep repo light
 *.parquet
 *.csv
+.cache/
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+.DS_Store
